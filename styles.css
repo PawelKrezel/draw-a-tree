@@ -1,0 +1,48 @@
+body {
+  font-family: Arial, sans-serif;
+  text-align: center;
+  margin: 20px;
+}
+
+form {
+  margin-bottom: 20px;
+}
+input, button, select{
+    padding: 1em 1.5em;
+}
+
+#treeContainer {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+#treeCanvas {
+  width: 90vw;
+  height: 80vh;
+  border: 1px solid #ccc;
+}
+
+.node {
+  fill: #4a90e2;
+  stroke: #333;
+  stroke-width: 2px;
+  cursor: pointer;
+  transition: all 0.2s ease;
+}
+
+.node:hover {
+  fill: #5aa0f5;
+}
+
+.node.selected {
+  stroke: gold;
+  stroke-width: 4px;
+}
+
+.label {
+  fill: white;
+  font-size: 12px;
+  text-anchor: middle;
+  dominant-baseline: middle;
+}

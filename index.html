@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Tree Visualizer</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <!--
+    Use of AI Disclaimer
+    This project includes portions of code, design structure, and written documentation that were
+    developed with assistance from OpenAI’s ChatGPT (GPT-5).
+
+    AI was used to generate this while treeRender.js script as well as the HTML template
+    -->
+  <h1>Tree Visualizer</h1>
+
+  <form id="treeForm">
+    <label for="treeType">Tree Type:</label>
+    <select id="treeType">
+      <option value="varied" title="will generate a tree with nodes containing a random number of children [in range of 1 to 4]">Varied</option>
+      <option value="binary">Binary</option>
+      <option value="ternary">Ternary</option>
+    </select>
+
+    <label for="layers">Layers:</label>
+    <input type="number" id="layers" min="1" max="8" value="3">
+
+    <button type="submit">Draw Tree</button>
+  </form>
+
+  <div id="treeContainer">
+    <svg id="treeCanvas"></svg>
+  </div>
+
+  <script src="treeRender.js"></script>
+</body>
+</html>
